@@ -3,5 +3,5 @@
   "installCommand": "",
   "buildCommand": "",
   "outputDirectory": "forward",
-  "rewrites": [{ "source": "/(.*)", "destination": "https://ryan-labour-lawrence-beginner.trycloudflare.com/$1" }]
+  "rewrites": [{ "source": "/(.*)", "destination": "https://rural-orchid-rail-75.hostingersite.com/$1" }]
 }
