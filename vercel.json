@@ -3,5 +3,5 @@
   "installCommand": "",
   "buildCommand": "",
   "outputDirectory": "forward",
-  "rewrites": [{ "source": "/(.*)", "destination": "https://width-list-north-coupon.trycloudflare.com/$1" }]
+  "rewrites": [{ "source": "/(.*)", "destination": "https://ryan-labour-lawrence-beginner.trycloudflare.com/$1" }]
 }
