@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Bookings data stays off GitHub
+*.sqlite
+server.zip

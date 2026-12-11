@@ -1,0 +1,1 @@
+This address forwards to the current ticket site. See vercel.json.

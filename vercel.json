@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "forward",
+  "rewrites": [{ "source": "/(.*)", "destination": "https://width-list-north-coupon.trycloudflare.com/$1" }]
+}
